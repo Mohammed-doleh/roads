@@ -1,0 +1,20 @@
+{
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "forgotPassword": "Forgot Password?",
+  "rememberMe": "Remember Me",
+  "logIn": "Log In",
+  "signUp": "Sign up",
+  "or": "OR",
+  "logInWithGoogle": "Log in with Google",
+  "signUpWithGoogle": "Sign up with Google",
+  "dontHaveAccount": "Don't have an account?",
+  "name": "Name",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "welcome": "Welcome",
+  "search": "Search",
+  "changeName": "Change name",
+  "logOut": "Log out"
+}
