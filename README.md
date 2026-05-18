@@ -140,6 +140,10 @@ flutter_localizations
 - Firebase API keys in `firebase_options.dart` are restricted by Firebase security rules and SHA certificate fingerprints
 
 ---
+## 🔗 Related Projects
+
+- **Telegram Bot Backend** → [telegram_flask_bot](https://github.com/Mohammed-doleh/telegram_flask_bot)  
+  The Python/Flask bot that reads Telegram messages and updates Firestore automatically.
 
 ## 📄 License
 
